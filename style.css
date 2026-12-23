@@ -308,3 +308,5 @@ li { margin-bottom: .35rem; }
 /* --- Call button --- */
 .call-now { display: inline-block; padding: .55rem 1.1rem; background: #d9480f; color: #fff; border-radius: 6px; font-weight: 700; text-decoration: none; }
 .call-now:hover { background: #b33a0a; color: #fff; text-decoration: none; }
+
+.footer-bottom a { color: #b8d0e8; text-decoration: underline; }
