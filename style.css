@@ -304,3 +304,7 @@ li { margin-bottom: .35rem; }
   .styled-table { font-size: .82rem; }
   .styled-table th, .styled-table td { padding: .55rem .7rem; }
 }
+
+/* --- Call button --- */
+.call-now { display: inline-block; padding: .55rem 1.1rem; background: #d9480f; color: #fff; border-radius: 6px; font-weight: 700; text-decoration: none; }
+.call-now:hover { background: #b33a0a; color: #fff; text-decoration: none; }
